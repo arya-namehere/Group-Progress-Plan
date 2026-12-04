@@ -9,49 +9,49 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
         /* ======================================================================
-           DESIGN TOKENS: LIGHT MODE & FULL DARK MODE ADAPTATION
+           DESIGN TOKENS: WARM LOW-GLARE LIGHT MODE & FULL DARK MODE ADAPTATION
            ====================================================================== */
         :root {
-            --bg-canvas: #F9F9FB;
-            --bg-surface: #FFFFFF;
-            --bg-card: #FFFFFF;
-            --bg-subtle: #F1F5F9;
-            --bg-hover: #E2E8F0;
-            --bg-header: rgba(255, 255, 255, 0.94);
+            --bg-canvas: #F1EFEA;
+            --bg-surface: #F6F4EF;
+            --bg-card: #FAF9F6;
+            --bg-subtle: #EAE6DF;
+            --bg-hover: #DFD9CF;
+            --bg-header: rgba(246, 244, 239, 0.94);
 
-            --text-primary: #0F172A;
-            --text-secondary: #334155;
-            --text-muted: #64748B;
+            --text-primary: #262522;
+            --text-secondary: #524F49;
+            --text-muted: #7C776E;
 
-            --border-hairline: #E2E8F0;
-            --border-strong: #CBD5E1;
+            --border-hairline: #DCD6CC;
+            --border-strong: #C9C1B4;
 
-            --indigo: #4F46E5;
-            --indigo-hover: #4338CA;
-            --indigo-soft: #EEF2FF;
-            --indigo-border: #C7D2FE;
-            --indigo-text: #3730A3;
+            --indigo: #4B46B5;
+            --indigo-hover: #3D389E;
+            --indigo-soft: #E9E8F6;
+            --indigo-border: #C5C2EA;
+            --indigo-text: #353185;
 
-            --emerald: #059669;
-            --emerald-soft: #ECFDF5;
-            --emerald-border: #A7F3D0;
-            --emerald-text: #065F46;
+            --emerald: #1E7A56;
+            --emerald-soft: #E3F1EB;
+            --emerald-border: #B3D9C9;
+            --emerald-text: #175E42;
 
-            --amber: #D97706;
-            --amber-soft: #FFFBEB;
-            --amber-border: #FDE68A;
-            --amber-text: #92400E;
+            --amber: #B86B14;
+            --amber-soft: #F6ECE0;
+            --amber-border: #E4C9A8;
+            --amber-text: #8A4F0D;
 
-            --crimson: #DC2626;
-            --crimson-soft: #FEF2F2;
-            --crimson-border: #FECACA;
-            --crimson-text: #991B1B;
+            --crimson: #B93838;
+            --crimson-soft: #F7E6E6;
+            --crimson-border: #E5BDBD;
+            --crimson-text: #8C2828;
 
             --radius-card: 14px;
             --radius-control: 9px;
-            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03);
-            --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
-            --shadow-drawer: -12px 0 32px rgba(15, 23, 42, 0.14);
+            --shadow-sm: 0 1px 2px rgba(38, 37, 34, 0.04), 0 1px 3px rgba(38, 37, 34, 0.03);
+            --shadow-md: 0 10px 25px -5px rgba(38, 37, 34, 0.09), 0 4px 10px -2px rgba(38, 37, 34, 0.05);
+            --shadow-drawer: -12px 0 32px rgba(38, 37, 34, 0.14);
         }
 
         [data-theme="dark"] {
@@ -407,7 +407,7 @@
         .tool-btn.primary {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .tool-btn.primary:hover {
@@ -434,7 +434,7 @@
             padding: 0 5px;
             border-radius: 999px;
             background: var(--amber);
-            color: #FFFFFF;
+            color: #FAF9F6;
             font-family: 'JetBrains Mono', monospace;
             font-size: 11px;
             font-weight: 700;
@@ -654,7 +654,7 @@
 
         .sync-status-pill.connected .sync-dot {
             background: var(--emerald);
-            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+            box-shadow: 0 0 0 3px rgba(30, 122, 86, 0.22);
         }
 
         .sync-status-pill.connecting {
@@ -718,7 +718,7 @@
         .sync-btn.primary {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .sync-btn.primary:hover {
@@ -810,7 +810,7 @@
             border-radius: 8px;
             border: none;
             background: var(--crimson);
-            color: #FFFFFF;
+            color: #FAF9F6;
             font-family: inherit;
             font-size: 12.5px;
             font-weight: 700;
@@ -822,7 +822,7 @@
             border-radius: 8px;
             border: none;
             background: var(--amber);
-            color: #FFFFFF;
+            color: #FAF9F6;
             font-family: inherit;
             font-size: 12.5px;
             font-weight: 700;
@@ -969,7 +969,7 @@
         .step-pill.active {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         /* Form Page Card */
@@ -1045,11 +1045,11 @@
         select:focus {
             outline: none;
             border-color: var(--indigo);
-            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+            box-shadow: 0 0 0 3px rgba(75, 70, 181, 0.16);
         }
 
         textarea {
-            min-height: 78px;
+            min-height: 84px;
             resize: vertical;
         }
 
@@ -1064,30 +1064,36 @@
             display: inline-flex;
             align-items: center;
             border: 1px solid var(--border-strong);
-            border-radius: 8px;
+            border-radius: 9px;
             overflow: hidden;
             background: var(--bg-surface);
         }
 
         .stepper-btn {
-            width: 30px;
-            height: 30px;
+            width: 34px;
+            height: 32px;
             border: none;
             background: var(--bg-subtle);
-            font-size: 16px;
+            font-size: 17px;
             font-weight: 700;
             color: var(--text-primary);
             cursor: pointer;
+            transition: background-color 0.14s ease;
         }
 
-        .stepper-btn:hover {
+        .stepper-btn:hover:not(:disabled) {
             background: var(--bg-hover);
         }
 
+        .stepper-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
         .stepper-count {
-            padding: 0 12px;
+            padding: 0 14px;
             font-family: 'JetBrains Mono', monospace;
-            font-size: 13px;
+            font-size: 13.5px;
             font-weight: 700;
             color: var(--text-primary);
         }
@@ -1176,7 +1182,7 @@
         .choice-pill.selected {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         /* Brainstorm Timer */
@@ -1223,7 +1229,7 @@
         .timer-btn.primary {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         /* Tables */
@@ -1417,7 +1423,7 @@
         .nav-action-btn.primary {
             background: var(--indigo);
             border: 1px solid var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .nav-action-btn.primary:hover {
@@ -1448,7 +1454,7 @@
         .drawer-backdrop {
             position: fixed;
             inset: 0;
-            background: rgba(15, 23, 42, 0.45);
+            background: rgba(38, 37, 34, 0.45);
             z-index: 800;
             opacity: 0;
             pointer-events: none;
@@ -1545,31 +1551,6 @@
             display: flex;
             flex-direction: column;
             gap: 12px;
-        }
-
-        .struggle-cat-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-
-        .struggle-cat-pill {
-            padding: 5px 10px;
-            border-radius: 999px;
-            border: 1px solid var(--border-strong);
-            background: var(--bg-card);
-            color: var(--text-secondary);
-            font-family: inherit;
-            font-size: 11.5px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.12s ease;
-        }
-
-        .struggle-cat-pill.selected {
-            background: var(--amber);
-            border-color: var(--amber);
-            color: #FFFFFF;
         }
 
         .struggle-item-card {
@@ -1805,7 +1786,7 @@
         .td-filter-pill.active {
             background: var(--indigo);
             border-color: var(--indigo);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .td-groups-grid {
@@ -1996,13 +1977,13 @@
         .status-toggle-btn.pass.active {
             background: var(--emerald);
             border-color: var(--emerald);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .status-toggle-btn.revise.active {
             background: var(--crimson);
             border-color: var(--crimson);
-            color: #FFFFFF;
+            color: #FAF9F6;
         }
 
         .teacher-initials {
@@ -2048,7 +2029,7 @@
         .modal-overlay {
             position: fixed;
             inset: 0;
-            background: rgba(15, 23, 42, 0.55);
+            background: rgba(38, 37, 34, 0.55);
             display: none;
             align-items: center;
             justify-content: center;
@@ -2123,7 +2104,7 @@
             .form-page {
                 display: block !important;
                 box-shadow: none !important;
-                border: 1px solid #CBD5E1 !important;
+                border: 1px solid #C9C1B4 !important;
                 page-break-inside: avoid;
             }
         }
@@ -2438,14 +2419,14 @@
                         <h2 class="section-title">1. Group Roster &amp; Goal</h2>
                         <div>
                             <label class="field-label" style="display:inline-block; margin-right: 8px;">Team Size:</label>
-                            <div class="stepper-ctrl" style="height: 32px; vertical-align: middle;">
-                                <button type="button" class="stepper-btn" id="btnMemberMinus" aria-label="Remove member">&minus;</button>
+                            <div class="stepper-ctrl" style="vertical-align: middle;">
+                                <button type="button" class="stepper-btn" id="btnMemberMinus" aria-label="Remove member" title="Remove group member">&minus;</button>
                                 <span class="stepper-count" id="memberCountDisplay">4</span>
-                                <button type="button" class="stepper-btn" id="btnMemberPlus" aria-label="Add member">+</button>
+                                <button type="button" class="stepper-btn" id="btnMemberPlus" aria-label="Add member" title="Add group member">+</button>
                             </div>
                         </div>
                     </div>
-                    <p class="section-instruction">Step 1: Fill out your group members' names and identify the goal of the assignment.</p>
+                    <p class="section-instruction">Step 1: Adjust your team size (2&ndash;8 members), fill out your group members' names, and identify the goal of the assignment.</p>
 
                     <div class="two-col-grid" style="margin-bottom: 20px;">
                         <div>
@@ -2462,9 +2443,9 @@
                     <div class="roster-grid" id="rosterGrid"></div>
 
                     <div class="goal-row">
-                        <label class="field-label" for="projectGoalInput" style="text-transform: uppercase;">Group Goal (50 words max)</label>
-                        <textarea id="projectGoalInput" data-field="projectGoal" data-maxwords="50" placeholder="What is your group aiming to accomplish during this assignment or experiment?"></textarea>
-                        <span class="wc-pill" id="wc-projectGoal">0 / 50 words</span>
+                        <label class="field-label" for="projectGoalInput" style="text-transform: uppercase;">Group Goal (150 words max)</label>
+                        <textarea id="projectGoalInput" data-field="projectGoal" data-maxwords="150" placeholder="What is your group aiming to accomplish during this assignment or experiment?"></textarea>
+                        <span class="wc-pill" id="wc-projectGoal">0 / 150 words</span>
                     </div>
 
                     <div class="decision-row">
@@ -2514,15 +2495,15 @@
                     </div>
 
                     <div class="goal-row">
-                        <label class="field-label" style="text-transform: uppercase;">What do we all understand? (50 words max)</label>
-                        <textarea data-field="sharedConsensus" data-maxwords="50" placeholder="Summarize points of shared consensus..."></textarea>
-                        <span class="wc-pill" id="wc-sharedConsensus">0 / 50 words</span>
+                        <label class="field-label" style="text-transform: uppercase;">What do we all understand? (150 words max)</label>
+                        <textarea data-field="sharedConsensus" data-maxwords="150" placeholder="Summarize points of shared consensus..."></textarea>
+                        <span class="wc-pill" id="wc-sharedConsensus">0 / 150 words</span>
                     </div>
 
                     <div class="goal-row" style="margin-bottom:0;">
-                        <label class="field-label" style="text-transform: uppercase;">Questions we need to ask the teacher (50 words max)</label>
-                        <textarea data-field="teacherQuestions" data-maxwords="50" placeholder="List remaining unresolved confusions..."></textarea>
-                        <span class="wc-pill" id="wc-teacherQuestions">0 / 50 words</span>
+                        <label class="field-label" style="text-transform: uppercase;">Questions we need to ask the teacher (150 words max)</label>
+                        <textarea data-field="teacherQuestions" data-maxwords="150" placeholder="List remaining unresolved confusions..."></textarea>
+                        <span class="wc-pill" id="wc-teacherQuestions">0 / 150 words</span>
                     </div>
                 </section>
 
@@ -2582,15 +2563,15 @@
                     <div class="section-divider"></div>
 
                     <div class="goal-row">
-                        <label class="field-label" style="text-transform: uppercase;">One thing our group did well together (50 words max)</label>
-                        <textarea data-field="teamWin" data-maxwords="50" placeholder="What was your team's greatest strength?"></textarea>
-                        <span class="wc-pill" id="wc-teamWin">0 / 50 words</span>
+                        <label class="field-label" style="text-transform: uppercase;">One thing our group did well together (150 words max)</label>
+                        <textarea data-field="teamWin" data-maxwords="150" placeholder="What was your team's greatest strength?"></textarea>
+                        <span class="wc-pill" id="wc-teamWin">0 / 150 words</span>
                     </div>
 
                     <div class="goal-row">
-                        <label class="field-label" style="text-transform: uppercase;">One thing we would do differently next time (50 words max)</label>
-                        <textarea data-field="nextTime" data-maxwords="50" placeholder="What area can be improved?"></textarea>
-                        <span class="wc-pill" id="wc-nextTime">0 / 50 words</span>
+                        <label class="field-label" style="text-transform: uppercase;">One thing we would do differently next time (150 words max)</label>
+                        <textarea data-field="nextTime" data-maxwords="150" placeholder="What area can be improved?"></textarea>
+                        <span class="wc-pill" id="wc-nextTime">0 / 150 words</span>
                     </div>
 
                     <div class="student-signoff-readonly">
@@ -2599,19 +2580,20 @@
                     </div>
                 </section>
 
-                <!-- PAGE 5: PEER EVALUATION -->
+                <!-- PAGE 5: PEER EVALUATION (OUT OF 4 PER MILESTONE, / 16 TOTAL) -->
                 <section class="form-page" id="page5" data-page="5">
                     <div class="section-header">
                         <h2 class="section-title">Self-Check Participation Tracker</h2>
-                        <span id="groupAvgDisplay" style="font-weight:700; color:var(--indigo); font-size: 13.5px;">Group Avg: 0.0 / 20</span>
+                        <span id="groupAvgDisplay" style="font-weight:700; color:var(--indigo); font-size: 13.5px;">Group Avg: 0.0 / 16</span>
                     </div>
-                    <p class="section-instruction">Step 5: Assess how each peer contributed to the activity and self-grade each other. (Stays private on this device.)</p>
+                    <p class="section-instruction">Step 5: Assess how each peer contributed to the activity and self-grade each other out of 4 per milestone. (Stays private on this device.)</p>
 
                     <div class="rubric-bar">
-                        <strong style="color:var(--text-primary);">Scoring Key (0-5 pts per milestone):</strong><br>
-                        <strong>5</strong> = Great help &amp; completed task &bull;
-                        <strong>3-4</strong> = Completed task &bull;
-                        <strong>1-2</strong> = Needed constant prompting &bull;
+                        <strong style="color:var(--text-primary);">Scoring Key (0&ndash;4 pts per milestone):</strong><br>
+                        <strong>4</strong> = Great help &amp; completed task &bull;
+                        <strong>3</strong> = Completed task &bull;
+                        <strong>2</strong> = Needed occasional prompting &bull;
+                        <strong>1</strong> = Needed constant prompting &bull;
                         <strong>0</strong> = Did not participate
                     </div>
 
@@ -2620,11 +2602,11 @@
                             <thead>
                                 <tr>
                                     <th style="width:20%;">MEMBER NAME</th>
-                                    <th style="width:12%; text-align:center;">M1 (/5)</th>
-                                    <th style="width:12%; text-align:center;">M2 (/5)</th>
-                                    <th style="width:12%; text-align:center;">M3 (/5)</th>
-                                    <th style="width:12%; text-align:center;">M4 (/5)</th>
-                                    <th style="width:16%; text-align:center;">TOTAL (/20)</th>
+                                    <th style="width:12%; text-align:center;">M1 (/4)</th>
+                                    <th style="width:12%; text-align:center;">M2 (/4)</th>
+                                    <th style="width:12%; text-align:center;">M3 (/4)</th>
+                                    <th style="width:12%; text-align:center;">M4 (/4)</th>
+                                    <th style="width:16%; text-align:center;">TOTAL (/16)</th>
                                     <th style="width:16%; text-align:center;">TIER RATING</th>
                                 </tr>
                             </thead>
@@ -2950,11 +2932,11 @@
         const CLIENT_SID = "u_" + Math.random().toString(36).slice(2, 10);
 
         const STEP_TITLES = {
-            1: "Step 1: Fill out your group members' names and identify the goal of the assignment",
+            1: "Step 1: Adjust your team size (2-8), fill out member names, and identify the goal of the assignment",
             2: "Step 2: Come up with one struggle and one understanding",
             3: "Step 3: Create an outline and detailed draft for the project or task the group is doing",
             4: "Step 4: Take a look at the final checklist to make sure everyone agrees with the plan",
-            5: "Step 5: Assess how each peer contributed to the activity and self-grade each other"
+            5: "Step 5: Assess how each peer contributed to the activity and self-grade each other out of 4"
         };
 
         function generateId(prefix) {
@@ -2979,7 +2961,7 @@
         }
 
         /* ======================================================================
-           0. DARK MODE & LIGHT MODE THEME SYSTEM
+           0. WARM LOW-GLARE LIGHT MODE & DARK MODE THEME SYSTEM
            ====================================================================== */
         function initTheme() {
             let saved = null;
@@ -3187,7 +3169,7 @@
         }
 
         /* ======================================================================
-           3. GROUP DATABASE STATE & LOCAL PERSISTENCE
+           3. GROUP DATABASE STATE & LOCAL PERSISTENCE (0-4 PEER SCALE)
            ====================================================================== */
         function createBlankGroup(id, nameOverride, periodOverride) {
             return {
@@ -3228,6 +3210,18 @@
             };
         }
 
+        function clampPeerScore(val) {
+            const n = Number(val) || 0;
+            return String(Math.max(0, Math.min(4, Math.round(n))));
+        }
+
+        function getPeerTierInfo(total) {
+            if (total >= 15) return { cls: "exemplary", label: "Exemplary" };
+            if (total >= 12) return { cls: "solid", label: "Solid" };
+            if (total >= 8) return { cls: "developing", label: "Developing" };
+            return { cls: "concern", label: "Needs Prompting" };
+        }
+
         function createSampleClassGroups() {
             const now = Date.now();
             const today = new Date().toISOString().split("T")[0];
@@ -3258,10 +3252,10 @@
                 "2": { status: "pass", initials: "MR.K", verifiedBy: "Mr. K (Demo)" },
                 "4": { status: "", initials: "", verifiedBy: "" }
             };
-            g1.members[0] = { name: "Maya Lin", initials: "ML", understanding: "Series vs parallel battery wiring", confusion: "How to size resistor for 3V LED", helper: "Sofia Alvarez", outlineTask: "Circuit schematic & load table", draftTask: "Assemble solar panel array", peerChecker: "Devon Brooks", m1: "5", m2: "5", m3: "4", m4: "5" };
-            g1.members[1] = { name: "Devon Brooks", initials: "DB", understanding: "Peak kilowatt demand calculation", confusion: "Converter efficiency loss %", helper: "Maya Lin", outlineTask: "Gather municipal outage data", draftTask: "Write methodology & data slides", peerChecker: "Leo Chen", m1: "4", m2: "5", m3: "5", m4: "4" };
-            g1.members[2] = { name: "Sofia Alvarez", initials: "SA", understanding: "LED polarity & breadboard rails", confusion: "Switch toggle orientation", helper: "Leo Chen", outlineTask: "Foam-core building layout", draftTask: "Wire hospital & school nodes", peerChecker: "Maya Lin", m1: "5", m2: "4", m3: "5", m4: "5" };
-            g1.members[3] = { name: "Leo Chen", initials: "LC", understanding: "Presentation rubric criteria", confusion: "Time limit per speaker", helper: "Devon Brooks", outlineTask: "Slide deck visual template", draftTask: "Final formatting & speaker notes", peerChecker: "Sofia Alvarez", m1: "4", m2: "4", m3: "4", m4: "5" };
+            g1.members[0] = { name: "Maya Lin", initials: "ML", understanding: "Series vs parallel battery wiring", confusion: "How to size resistor for 3V LED", helper: "Sofia Alvarez", outlineTask: "Circuit schematic & load table", draftTask: "Assemble solar panel array", peerChecker: "Devon Brooks", m1: "4", m2: "4", m3: "3", m4: "4" };
+            g1.members[1] = { name: "Devon Brooks", initials: "DB", understanding: "Peak kilowatt demand calculation", confusion: "Converter efficiency loss %", helper: "Maya Lin", outlineTask: "Gather municipal outage data", draftTask: "Write methodology & data slides", peerChecker: "Leo Chen", m1: "3", m2: "4", m3: "4", m4: "3" };
+            g1.members[2] = { name: "Sofia Alvarez", initials: "SA", understanding: "LED polarity & breadboard rails", confusion: "Switch toggle orientation", helper: "Leo Chen", outlineTask: "Foam-core building layout", draftTask: "Wire hospital & school nodes", peerChecker: "Maya Lin", m1: "4", m2: "3", m3: "4", m4: "4" };
+            g1.members[3] = { name: "Leo Chen", initials: "LC", understanding: "Presentation rubric criteria", confusion: "Time limit per speaker", helper: "Devon Brooks", outlineTask: "Slide deck visual template", draftTask: "Final formatting & speaker notes", peerChecker: "Sofia Alvarez", m1: "3", m2: "3", m3: "3", m4: "4" };
             g1.updatedAt = now - 1000 * 60 * 3;
 
             const g2 = createBlankGroup("sample_solar", "Solar Pioneers — Passive Cooling", "Period 3");
@@ -3287,10 +3281,10 @@
                 "2": { status: "revise", initials: "MR.K", verifiedBy: "Mr. K (Demo)" },
                 "4": { status: "", initials: "", verifiedBy: "" }
             };
-            g2.members[0] = { name: "Jordan Vance", initials: "JV", understanding: "Control vs experimental setup", confusion: "Thermometer placement height", helper: "Amina Patel", outlineTask: "Thermal test protocol", draftTask: "Run 3 heat-lamp cooling trials", peerChecker: "Amina Patel", m1: "4", m2: "4", m3: "3", m4: "4" };
-            g2.members[1] = { name: "Amina Patel", initials: "AP", understanding: "Thermal conductivity of insulation", confusion: "Airflow vent angle", helper: "Tyler Ross", outlineTask: "Insulation comparison chart", draftTask: "Graph cooling curve data", peerChecker: "Jordan Vance", m1: "5", m2: "5", m3: "4", m4: "4" };
-            g2.members[2] = { name: "Tyler Ross", initials: "TR", understanding: "Box frame assembly", confusion: "Roof overhang dimensions", helper: "Jordan Vance", outlineTask: "Cut cardboard shelter walls", draftTask: "Install louvers & reflective roof", peerChecker: "Chloe Kim", m1: "3", m2: "2", m3: "3", m4: "3" };
-            g2.members[3] = { name: "Chloe Kim", initials: "", understanding: "Poster layout sections", confusion: "Which graph goes in Results", helper: "Amina Patel", outlineTask: "Poster title & hypothesis", draftTask: "Write conclusion & abstract", peerChecker: "Tyler Ross", m1: "3", m2: "3", m3: "2", m4: "3" };
+            g2.members[0] = { name: "Jordan Vance", initials: "JV", understanding: "Control vs experimental setup", confusion: "Thermometer placement height", helper: "Amina Patel", outlineTask: "Thermal test protocol", draftTask: "Run 3 heat-lamp cooling trials", peerChecker: "Amina Patel", m1: "3", m2: "3", m3: "2", m4: "3" };
+            g2.members[1] = { name: "Amina Patel", initials: "AP", understanding: "Thermal conductivity of insulation", confusion: "Airflow vent angle", helper: "Tyler Ross", outlineTask: "Insulation comparison chart", draftTask: "Graph cooling curve data", peerChecker: "Jordan Vance", m1: "4", m2: "4", m3: "3", m4: "3" };
+            g2.members[2] = { name: "Tyler Ross", initials: "TR", understanding: "Box frame assembly", confusion: "Roof overhang dimensions", helper: "Jordan Vance", outlineTask: "Cut cardboard shelter walls", draftTask: "Install louvers & reflective roof", peerChecker: "Chloe Kim", m1: "2", m2: "2", m3: "2", m4: "2" };
+            g2.members[3] = { name: "Chloe Kim", initials: "", understanding: "Poster layout sections", confusion: "Which graph goes in Results", helper: "Amina Patel", outlineTask: "Poster title & hypothesis", draftTask: "Write conclusion & abstract", peerChecker: "Tyler Ross", m1: "2", m2: "2", m3: "1", m4: "2" };
             g2.updatedAt = now - 1000 * 60 * 11;
 
             const g3 = createBlankGroup("sample_aquaguard", "AquaGuard — Greywater Filter", "Period 4");
@@ -3308,9 +3302,9 @@
                 "2": { status: "pass", initials: "MR.K", verifiedBy: "Mr. K (Demo)" },
                 "4": { status: "pass", initials: "MR.K", verifiedBy: "Mr. K (Demo)" }
             };
-            g3.members[0] = { name: "Elena Gomez", initials: "EG", understanding: "Turbidity NTU measurement", confusion: "None", helper: "Priya Nair", outlineTask: "Water testing protocol", draftTask: "Run 6 filtration trials", peerChecker: "Marcus Bell", m1: "5", m2: "5", m3: "5", m4: "5" };
-            g3.members[1] = { name: "Marcus Bell", initials: "MB", understanding: "PVC column sealing", confusion: "Flow rate valve adjustment", helper: "Elena Gomez", outlineTask: "Filter stand blueprint", draftTask: "Assemble 3-stage PVC column", peerChecker: "Priya Nair", m1: "5", m2: "5", m3: "5", m4: "5" };
-            g3.members[2] = { name: "Priya Nair", initials: "PN", understanding: "Cost-per-liter calculation", confusion: "None", helper: "Elena Gomez", outlineTask: "Materials budget sheet", draftTask: "Final presentation slides", peerChecker: "Elena Gomez", m1: "5", m2: "5", m3: "5", m4: "5" };
+            g3.members[0] = { name: "Elena Gomez", initials: "EG", understanding: "Turbidity NTU measurement", confusion: "None", helper: "Priya Nair", outlineTask: "Water testing protocol", draftTask: "Run 6 filtration trials", peerChecker: "Marcus Bell", m1: "4", m2: "4", m3: "4", m4: "4" };
+            g3.members[1] = { name: "Marcus Bell", initials: "MB", understanding: "PVC column sealing", confusion: "Flow rate valve adjustment", helper: "Elena Gomez", outlineTask: "Filter stand blueprint", draftTask: "Assemble 3-stage PVC column", peerChecker: "Priya Nair", m1: "4", m2: "4", m3: "4", m4: "4" };
+            g3.members[2] = { name: "Priya Nair", initials: "PN", understanding: "Cost-per-liter calculation", confusion: "None", helper: "Elena Gomez", outlineTask: "Materials budget sheet", draftTask: "Final presentation slides", peerChecker: "Elena Gomez", m1: "4", m2: "4", m3: "4", m4: "4" };
             g3.updatedAt = now - 1000 * 60 * 24;
 
             const g4 = createBlankGroup("sample_aerogrid", "AeroGrid — Wind Turbine Pitch", "Period 4");
@@ -3318,10 +3312,10 @@
             g4.roomCode = "AERO4";
             g4.memberCount = 4;
             g4.projectGoal = "Test 3 wind turbine blade pitch angles (15°, 30°, 45°) to find which produces the highest milliwatt output at low fan speeds.";
-            g4.members[0] = { name: "Samir Shah", initials: "SS", understanding: "Multimeter mW reading", confusion: "Fan distance standardization", helper: "Hannah O'Connor", outlineTask: "Voltage data sheet", draftTask: "Test 3 pitch angles", peerChecker: "Hannah O'Connor", m1: "4", m2: "3", m3: "3", m4: "3" };
-            g4.members[1] = { name: "Hannah O'Connor", initials: "HO", understanding: "Airfoil lift vs drag", confusion: "Optimal blade chord width", helper: "Samir Shah", outlineTask: "Blade geometry sketch", draftTask: "Cut balsa blade sets", peerChecker: "Noah Williams", m1: "4", m2: "4", m3: "3", m4: "3" };
-            g4.members[2] = { name: "Noah Williams", initials: "", understanding: "Hub mounting", confusion: "Protractor angle lock", helper: "Samir Shah", outlineTask: "Prepare turbine hub", draftTask: "Mount blades & balance", peerChecker: "Zoe Martinez", m1: "3", m2: "2", m3: "2", m4: "2" };
-            g4.members[3] = { name: "Zoe Martinez", initials: "ZM", understanding: "Bar graph comparison", confusion: "Error bar calculation", helper: "Hannah O'Connor", outlineTask: "Slide deck outline", draftTask: "Results & conclusion slides", peerChecker: "Samir Shah", m1: "3", m2: "3", m3: "3", m4: "3" };
+            g4.members[0] = { name: "Samir Shah", initials: "SS", understanding: "Multimeter mW reading", confusion: "Fan distance standardization", helper: "Hannah O'Connor", outlineTask: "Voltage data sheet", draftTask: "Test 3 pitch angles", peerChecker: "Hannah O'Connor", m1: "3", m2: "2", m3: "2", m4: "2" };
+            g4.members[1] = { name: "Hannah O'Connor", initials: "HO", understanding: "Airfoil lift vs drag", confusion: "Optimal blade chord width", helper: "Samir Shah", outlineTask: "Blade geometry sketch", draftTask: "Cut balsa blade sets", peerChecker: "Noah Williams", m1: "3", m2: "3", m3: "2", m4: "2" };
+            g4.members[2] = { name: "Noah Williams", initials: "", understanding: "Hub mounting", confusion: "Protractor angle lock", helper: "Samir Shah", outlineTask: "Prepare turbine hub", draftTask: "Mount blades & balance", peerChecker: "Zoe Martinez", m1: "2", m2: "1", m3: "1", m4: "1" };
+            g4.members[3] = { name: "Zoe Martinez", initials: "ZM", understanding: "Bar graph comparison", confusion: "Error bar calculation", helper: "Hannah O'Connor", outlineTask: "Slide deck outline", draftTask: "Results & conclusion slides", peerChecker: "Samir Shah", m1: "2", m2: "2", m3: "2", m4: "2" };
             g4.updatedAt = now - 1000 * 60 * 39;
 
             return {
@@ -3341,6 +3335,18 @@
                         if (!parsed.activeGroupId || !parsed.groups[parsed.activeGroupId]) {
                             parsed.activeGroupId = Object.keys(parsed.groups)[0];
                         }
+                        Object.values(parsed.groups).forEach(g => {
+                            if (Array.isArray(g.members)) {
+                                g.members.forEach(m => {
+                                    if (m) {
+                                        m.m1 = clampPeerScore(m.m1);
+                                        m.m2 = clampPeerScore(m.m2);
+                                        m.m3 = clampPeerScore(m.m3);
+                                        m.m4 = clampPeerScore(m.m4);
+                                    }
+                                });
+                            }
+                        });
                         return Object.assign({
                             viewMode: "paged",
                             teacherSubView: "overview",
@@ -3382,6 +3388,22 @@
             }
             const g = db.groups[db.activeGroupId];
             if (!Array.isArray(g.struggles)) g.struggles = [];
+            while (g.members.length < 8) {
+                g.members.push({
+                    name: "",
+                    initials: "",
+                    understanding: "",
+                    confusion: "",
+                    helper: "",
+                    outlineTask: "",
+                    draftTask: "",
+                    peerChecker: "",
+                    m1: "0",
+                    m2: "0",
+                    m3: "0",
+                    m4: "0"
+                });
+            }
             return g;
         }
 
@@ -3890,17 +3912,22 @@
             let sum = 0;
             for (let i = 0; i < count; i++) {
                 const m = grp.members[i];
-                sum += Number(m.m1 || 0) + Number(m.m2 || 0) + Number(m.m3 || 0) + Number(m.m4 || 0);
+                sum += Number(clampPeerScore(m.m1)) + Number(clampPeerScore(m.m2)) + Number(clampPeerScore(m.m3)) + Number(clampPeerScore(m.m4));
             }
             const avg = count > 0 ? (sum / count).toFixed(1) : "0.0";
             const el = document.getElementById("groupAvgDisplay");
-            if (el) el.textContent = `Group Avg: ${avg} / 20`;
+            if (el) el.textContent = `Group Avg: ${avg} / 16`;
         }
 
         function renderMemberDependentSections() {
             const grp = getActiveGroup();
             const count = grp.memberCount;
             document.getElementById("memberCountDisplay").textContent = String(count);
+
+            const minusBtn = document.getElementById("btnMemberMinus");
+            const plusBtn = document.getElementById("btnMemberPlus");
+            if (minusBtn) minusBtn.disabled = count <= 2;
+            if (plusBtn) plusBtn.disabled = count >= 8;
 
             let memberOpts = '<option value="">Select teammate...</option>';
             for (let o = 0; o < count; o++) {
@@ -3965,23 +3992,31 @@
             document.getElementById("draftTableBody").innerHTML = draftHtml;
 
             let peerHtml = "";
-            const scoreOptsArr = ["0", "1", "2", "3", "4", "5"];
+            const scoreOptsArr = ["0", "1", "2", "3", "4"];
             for (let p = 0; p < count; p++) {
                 const mp = grp.members[p];
-                const makeOpts = prop => scoreOptsArr.map(v => `<option value="${v}"${String(mp[prop]) === v ? " selected" : ""}>${v}</option>`).join("");
-                const total = Number(mp.m1 || 0) + Number(mp.m2 || 0) + Number(mp.m3 || 0) + Number(mp.m4 || 0);
-                const tierCls = total >= 18 ? "exemplary" : (total >= 14 ? "solid" : (total >= 10 ? "developing" : "concern"));
-                const tierLabel = total >= 18 ? "Exemplary" : (total >= 14 ? "Solid" : (total >= 10 ? "Developing" : "Needs Prompting"));
+                const s1 = clampPeerScore(mp.m1);
+                const s2 = clampPeerScore(mp.m2);
+                const s3 = clampPeerScore(mp.m3);
+                const s4 = clampPeerScore(mp.m4);
+                mp.m1 = s1;
+                mp.m2 = s2;
+                mp.m3 = s3;
+                mp.m4 = s4;
+
+                const makeOpts = val => scoreOptsArr.map(v => `<option value="${v}"${val === v ? " selected" : ""}>${v}</option>`).join("");
+                const total = Number(s1) + Number(s2) + Number(s3) + Number(s4);
+                const tier = getPeerTierInfo(total);
 
                 peerHtml += `
                     <tr>
                         <td><span class="member-cell-name sync-member-name-${p}">${escapeHtml(getMemberDisplayName(grp, p))}</span></td>
-                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m1">${makeOpts("m1")}</select></td>
-                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m2">${makeOpts("m2")}</select></td>
-                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m3">${makeOpts("m3")}</select></td>
-                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m4">${makeOpts("m4")}</select></td>
-                        <td style="text-align:center;"><strong id="total-${p}">${total} / 20</strong></td>
-                        <td style="text-align:center;"><span class="tier-badge ${tierCls}" id="tierBadge-${p}">${tierLabel}</span></td>
+                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m1">${makeOpts(s1)}</select></td>
+                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m2">${makeOpts(s2)}</select></td>
+                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m3">${makeOpts(s3)}</select></td>
+                        <td style="text-align:center;"><select style="width:62px;padding:6px;text-align:center;" data-member-idx="${p}" data-member-prop="m4">${makeOpts(s4)}</select></td>
+                        <td style="text-align:center;"><strong id="total-${p}">${total} / 16</strong></td>
+                        <td style="text-align:center;"><span class="tier-badge ${tier.cls}" id="tierBadge-${p}">${tier.label}</span></td>
                     </tr>`;
             }
             document.getElementById("peerTableBody").innerHTML = peerHtml;
@@ -4010,7 +4045,7 @@
 
         function updateWordCount(textarea) {
             const field = textarea.getAttribute("data-field");
-            const max = Number(textarea.getAttribute("data-maxwords")) || 50;
+            const max = Number(textarea.getAttribute("data-maxwords")) || 150;
             const pill = document.getElementById("wc-" + field);
             if (!pill) return;
             const words = textarea.value.trim() ? textarea.value.trim().split(/\s+/).length : 0;
@@ -4921,6 +4956,7 @@
                     grp.memberCount--;
                     renderMemberDependentSections();
                     saveDatabase(false, true);
+                    showToast(`Team size adjusted to ${grp.memberCount} members`);
                 }
             });
 
@@ -4930,6 +4966,7 @@
                     grp.memberCount++;
                     renderMemberDependentSections();
                     saveDatabase(false, true);
+                    showToast(`Team size adjusted to ${grp.memberCount} members`);
                 }
             });
 
@@ -4954,21 +4991,23 @@
                 const idx = Number(target.getAttribute("data-member-idx"));
                 const prop = target.getAttribute("data-member-prop");
                 if (!grp.members[idx]) grp.members[idx] = {};
-                grp.members[idx][prop] = target.value;
 
                 if (prop === "m1" || prop === "m2" || prop === "m3" || prop === "m4") {
+                    grp.members[idx][prop] = clampPeerScore(target.value);
                     const m = grp.members[idx];
                     const total = Number(m.m1 || 0) + Number(m.m2 || 0) + Number(m.m3 || 0) + Number(m.m4 || 0);
+                    const tier = getPeerTierInfo(total);
                     const totalEl = document.getElementById("total-" + idx);
                     const badgeEl = document.getElementById("tierBadge-" + idx);
-                    if (totalEl) totalEl.textContent = `${total} / 20`;
+                    if (totalEl) totalEl.textContent = `${total} / 16`;
                     if (badgeEl) {
-                        badgeEl.className = "tier-badge " + (total >= 18 ? "exemplary" : (total >= 14 ? "solid" : (total >= 10 ? "developing" : "concern")));
-                        badgeEl.textContent = total >= 18 ? "Exemplary" : (total >= 14 ? "Solid" : (total >= 10 ? "Developing" : "Needs Prompting"));
+                        badgeEl.className = "tier-badge " + tier.cls;
+                        badgeEl.textContent = tier.label;
                     }
                     updateGroupAverageDisplay();
                     saveDatabase(true, true);
                 } else {
+                    grp.members[idx][prop] = target.value;
                     saveDatabase(false, true);
                 }
             });
